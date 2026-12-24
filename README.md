@@ -60,3 +60,4 @@ Make sure your portfolio satisfies the following requirements before submitting 
 - [surajgaud](https://www.surajgaud.com)
 - [smmariquit](https://stimmie.dev)
 - [Gii-DE](https://g-dea.com)
+- [smresponsibilities](https://shivammahajan.com/)
